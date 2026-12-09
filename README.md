@@ -1,37 +1,19 @@
-# Flexible-Jekyll is a simple and clean theme for Jekyll
+# Eduardo dos Santos de Souza
 
-![](https://github.com/artemsheludko/flexible-jekyll/blob/master/assets/img/promo-img.jpg?raw=true)
+Site pessoal: https://eduardosousant.github.io
 
-## Demo
+Assistente de Engenharia | Edificações | Orçamentista | Projetos AutoCAD & Revit — Cuiabá, MT.
 
-Check the theme in action [Demo](https://artemsheludko.github.io/flexible-jekyll/)
+Assistente administrativo no Detran MT desde 2014, com gestão administrativa, licitações e orçamentação de obras públicas e privadas. Também trabalho com projetos técnicos, planilhas orçamentárias, memoriais descritivos e composição de custos unitários.
 
-The main page would look like this:
+## Projetos
 
-![Main page preview](https://github.com/artemsheludko/flexible-jekyll/blob/master/assets/img/home-page.jpg?raw=true)
+- **civitastec** — CRM com Supabase, com dados de outorgas de água da SEMA-MT e da ANA (SNIRH), vencimento e protocolo de renovação no IOMAT.
 
-The post page would look like this:
+## Links
 
-![Post page preview](https://github.com/artemsheludko/flexible-jekyll/blob/master/assets/img/post-example.jpg?raw=true)
+- LinkedIn: https://www.linkedin.com/in/eduardo-santossouza/
+- GitHub: https://github.com/eduardosousant
+- E-mail: edusansou@gmail.com
 
-## Features
-
-- [Google Fonts](https://fonts.google.com/)
-- [Font Awesome](http://fontawesome.io/)
-- [Disqus](https://disqus.com/)
-- [Analytics](https://analytics.google.com/analytics/web/)
-- Support Emoji
-
-## Installation:
-
-Fork the ``master`` branch and follow the [Jekyll Installation Documentation](https://jekyllrb.com/docs/installation/).
-
-## License
-
-GNU General Public License v3.0
-
-## Premium Themes by Artem
-
-| [![Coderon Jekyll Theme](https://github.com/artemsheludko/artemsheludko.github.io/raw/master/assets/preview/coderon-preview.png?raw=true)](https://jekyllthemes.io/theme/coderon-blog-jekyll-theme) | [![Renva Portfolio Jekyll Theme](https://github.com/artemsheludko/artemsheludko.github.io/raw/master/assets/preview/renva-preview.png?raw=true)](https://jekyllthemes.io/theme/renva-portfolio-jekyll-theme) | [![Nomod](https://github.com/artemsheludko/artemsheludko.github.io/raw/master/assets/preview/nomod-preview.png?raw=true)](https://jekyllthemes.io/theme/nomod-blog-jekyll-theme) |
-|:---:|:---:|:---:|
-| **Coderon** | **Renva** | **Nomod** |
+Site feito com Jekyll, tema Flexible-Jekyll.

@@ -1,20 +1,20 @@
-title: Eduardo
+title: Eduardo dos Santos de Souza
 description: > # this means to ignore newlines until "baseurl:"
-  Portfólio, projetos e anotações de Eduardo.
+  Assistente de Engenharia | Edificações | Orçamentista | Projetos AutoCAD & Revit — Cuiabá, MT.
 permalink: ':title/'
 baseurl: "" # Deixe vazio para rodar na raiz de eduardosousant.github.io
 url: "https://eduardosousant.github.io" # Domínio principal (use ponto, não barra)
 site-twitter: #if your site has a twitter account, enter it here
 
 # Author Settings
-author: Eduardo # add your name
-author-img: david-freeman.jpg # add your photo
-about-author: Bem-vindo ao meu espaço pessoal. Em breve, mais detalhes sobre meus projetos e estudos. # add description
+author: Eduardo dos Santos de Souza # add your name
+author-img: eduardo.jpg # add your photo
+about-author: Assistente de Engenharia | Edificações | Orçamentista | Projetos AutoCAD & Revit. Assistente administrativo no Detran MT desde 2014, em Cuiabá, com gestão administrativa, licitações e orçamentação de obras. # add description
 social-twitter: # add your Twitter handle
 social-facebook: # add your Facebook handle
 social-github: eduardosousant # add your Github handle
-social-linkedin: # add your Linkedin handle
-social-email: # add your Email address
+social-linkedin: eduardo-santossouza # add your Linkedin handle
+social-email: edusansou@gmail.com # add your Email address
 
 # Disqus
 discus-identifier: # add your discus identifier
